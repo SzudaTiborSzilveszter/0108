@@ -1,0 +1,2 @@
+II/E:
+	Nagyobb számok száma: 2
